@@ -44,6 +44,7 @@ jobs:
 
       - name: Build And Release
         env:
+          CURSEFORGE_API_KEY: ${{ secrets.CURSEFORGE_API_KEY }}
           CURSEFORGE_TOKEN: ${{ secrets.CURSEFORGE_TOKEN }}
           MODRINTH_TOKEN: ${{ secrets.MODRINTH_TOKEN }}
         run: node ./node_modules/semantic-release/bin/semantic-release.js
