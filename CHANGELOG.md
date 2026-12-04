@@ -1,3 +1,9 @@
+## [5.0.2](https://github.com/pynickle/Neo-Language-Reload/compare/v5.0.1...v5.0.2) (2026-12-04)
+
+### 🐛 Bug Fixes
+
+* publish with semantic-release-minecraft 2.4.5 ([bb4485b](https://github.com/pynickle/Neo-Language-Reload/commit/bb4485b5013c18e4bbfdfd0fb10cc914342dc373))
+
 ## [5.0.1](https://github.com/pynickle/Neo-Language-Reload/compare/v5.0.0...v5.0.1) (2026-12-04)
 
 ### 🐛 Bug Fixes
