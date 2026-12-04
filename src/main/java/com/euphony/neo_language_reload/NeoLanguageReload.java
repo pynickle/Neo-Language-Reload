@@ -13,6 +13,7 @@ import net.minecraft.client.gui.screens.inventory.BookViewScreen;
 import net.minecraft.locale.Language;
 import net.minecraft.world.entity.Display;
 import net.minecraft.world.level.block.entity.SignBlockEntity;
+import net.minecraft.world.level.block.entity.SignTextSlot;
 import net.neoforged.api.distmarker.Dist;
 import net.neoforged.bus.api.IEventBus;
 import net.neoforged.fml.ModContainer;
@@ -22,7 +23,6 @@ import net.neoforged.neoforge.client.event.RegisterKeyMappingsEvent;
 import net.neoforged.neoforge.client.gui.IConfigScreenFactory;
 import org.jetbrains.annotations.NotNull;
 import org.jetbrains.annotations.Nullable;
-import org.lwjgl.glfw.GLFW;
 import org.slf4j.Logger;
 
 import java.util.LinkedList;
@@ -39,8 +39,7 @@ public class NeoLanguageReload {
     public static void onKeyEvent(RegisterKeyMappingsEvent event) {
         reloadLanguagesKey = new KeyMapping(
                 "key.debug.reloadLanguages",
-                InputConstants.Type.KEYSYM,
-                GLFW.GLFW_KEY_J,
+                InputConstants.KEY_J,
                 KeyMapping.Category.DEBUG
         );
 
@@ -74,8 +73,8 @@ public class NeoLanguageReload {
                 if (chunk == null) continue;
                 for (var blockEntity : chunk.getBlockEntities().values()) {
                     if (!(blockEntity instanceof SignBlockEntity sign)) continue;
-                    ((SignTextAccessor) sign.getFrontText()).languagereload_setOrderedMessages(null);
-                    ((SignTextAccessor) sign.getBackText()).languagereload_setOrderedMessages(null);
+                    ((SignTextAccessor) sign.getText(SignTextSlot.FRONT)).languagereload_setOrderedMessages(null);
+                    ((SignTextAccessor) sign.getText(SignTextSlot.BACK)).languagereload_setOrderedMessages(null);
                 }
             }
 

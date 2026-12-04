@@ -3,7 +3,15 @@
     "master"
   ],
   "plugins": [
-    "@semantic-release/commit-analyzer",
+    [
+      "@semantic-release/commit-analyzer",
+      {
+        "preset": "conventionalcommits",
+        "parserOpts": {
+          "noteKeywords": ["BREAKING CHANGE", "BREAKING CHANGES", "BREAKING"]
+        }
+      }
+    ],
     [
       "@semantic-release/release-notes-generator",
       {
@@ -47,9 +55,9 @@
     [
       "semantic-release-minecraft",
       {
-        "game_versions": ["26.2"],
+        "game_versions": ["26.3"],
         "mod_loaders": "neoforge",
-        "display_name": "[NeoForge 26.2] ${ nextRelease.version }",
+        "display_name": "[NeoForge 26.3] ${ nextRelease.version }",
         "glob": "build/libs/neo_language_reload-${ nextRelease.version }.jar",
         "curseforge": {
           "project_id": "1297244",
@@ -58,6 +66,7 @@
         },
         "modrinth": {
           "project_id": "QdvyilOW",
+          "environment": "client_only",
           "version_number": "${ nextRelease.version }+neoforge"
         }
       }

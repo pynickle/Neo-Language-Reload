@@ -11,7 +11,6 @@ import net.minecraft.client.resources.language.LanguageInfo;
 import net.minecraft.locale.Language;
 import net.minecraft.network.chat.Component;
 import net.minecraft.network.chat.ComponentUtils;
-import org.lwjgl.glfw.GLFW;
 import org.spongepowered.asm.mixin.Final;
 import org.spongepowered.asm.mixin.Mixin;
 import org.spongepowered.asm.mixin.Shadow;
@@ -97,10 +96,11 @@ public abstract class KeyboardMixin {
 
     @Inject(method = "charTyped", at = @At(value = "HEAD"), cancellable = true)
     private void onOnChar(long window, CharacterEvent event, CallbackInfo ci) {
-        var clientWindow = minecraft.getWindow();
-
-        if (InputConstants.isKeyDown(clientWindow, GLFW.GLFW_KEY_F3) && InputConstants.isKeyDown(clientWindow, GLFW.GLFW_KEY_J)) {
-            ci.cancel();
+        if (minecraft.options.keyDebugModifier.isDown()) {
+            var reloadLanguagesKeyCode = ((KeyBindingAccessor) NeoLanguageReload.reloadLanguagesKey).languagereload_getKey().getValue();
+            if (InputConstants.isKeyDown(reloadLanguagesKeyCode)) {
+                ci.cancel();
+            }
         }
     }
 }

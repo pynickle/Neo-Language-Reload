@@ -7,6 +7,6 @@ import org.spongepowered.asm.mixin.gen.Accessor;
 
 @Mixin(KeyMapping.class)
 public interface KeyBindingAccessor {
-    @Accessor("defaultKey")
-    InputConstants.Key languagereload_getBoundKey();
+    @Accessor("key")
+    InputConstants.Key languagereload_getKey();
 }

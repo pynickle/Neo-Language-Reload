@@ -17,6 +17,10 @@ Language Reload is a Fabric mod that adds quality of life changes related to lan
 
 I will try to keep it synchronized with the original mod version, so please be patient.
 
+### License
+
+This port is released under the [MIT License](LICENSE). It is based on [Language Reload](https://github.com/Jerozgen/LanguageReload) by Jerozgen, which is also MIT. The copyright notice and permission notice are in `LICENSE`.
+
 ### Compatibility
 
 #### Modern UI
