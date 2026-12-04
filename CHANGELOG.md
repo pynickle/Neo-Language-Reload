@@ -1,18 +1,3 @@
-## [5.0.0](https://github.com/pynickle/Neo-Language-Reload/compare/v4.0.0...v5.0.0) (2026-12-04)
-
-### ⚠ BREAKING CHANGES
-
-* port to 26.3
-
-### ✨ Features
-
-* port to 26.3, sync with Language Reload 1.7.8 ([a2ceb04](https://github.com/pynickle/Neo-Language-Reload/commit/a2ceb041e5579235a379967240c0ea9b6b9c4aa2))
-
-### 👷 CI/CD
-
-* pin conventional-changelog-conventionalcommits to 9.x ([de593ab](https://github.com/pynickle/Neo-Language-Reload/commit/de593ab340dd1aee6c4661bb246a85cd712cd3a2))
-* run semantic-release on Node 26 ([c2aa8aa](https://github.com/pynickle/Neo-Language-Reload/commit/c2aa8aaad12ca4841fb34707b983180e8f049503))
-
 ## [4.0.0](https://github.com/pynickle/Neo-Language-Reload/compare/v3.0.1...v4.0.0) (2026-06-21)
 
 ### ⚠ BREAKING CHANGES
