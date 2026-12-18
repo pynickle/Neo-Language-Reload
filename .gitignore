@@ -121,3 +121,5 @@ runs/
 node_modules/
 
 .mcp.json
+
+.agents/

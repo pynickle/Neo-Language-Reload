@@ -16,7 +16,7 @@ public class HeaderEntry extends LanguageListWidget.Entry {
     }
 
     @Override
-    public void extractContent(GuiGraphicsExtractor context, int mouseX, int mouseY, boolean hovered, float a) {
+    public void extractContent(GuiGraphicsExtractor context, boolean hovered) {
         var x = this.getX() + this.getWidth() / 2;
         var y = this.getContentYMiddle() - 9 / 2;
         context.centeredText(font, text, x, y, CommonColors.WHITE);

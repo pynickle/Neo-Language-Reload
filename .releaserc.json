@@ -39,7 +39,7 @@
     [
       "@semantic-release/exec",
       {
-        "prepareCmd": "./gradlew :jar -Pmod_version=${nextRelease.version}"
+        "prepareCmd": "./gradlew :fabric:build -Pmod_version=${nextRelease.version} && ./gradlew :neoforge:build -Pmod_version=${nextRelease.version}"
       }
     ],
     "@semantic-release/changelog",
@@ -55,9 +55,9 @@
     [
       "semantic-release-minecraft",
       {
-        "game_versions": ["26.3"],
+        "game_versions": ["26.4", "26.4.1"],
         "mod_loaders": "neoforge",
-        "display_name": "[NeoForge 26.3] ${ nextRelease.version }",
+        "display_name": "[NeoForge 26.4.1] ${ nextRelease.version }",
         "glob": "build/libs/neo_language_reload-${ nextRelease.version }.jar",
         "curseforge": {
           "project_id": "1297244",
