@@ -1,3 +1,17 @@
+## [6.0.0](https://github.com/pynickle/Neo-Language-Reload/compare/v5.0.2...v6.0.0) (2026-12-18)
+
+### ⚠ BREAKING CHANGES
+
+* port to 26.4.1
+
+### ✨ Features
+
+* port to 26.4.1 ([e34e700](https://github.com/pynickle/Neo-Language-Reload/commit/e34e700cf7873ef592e77debcbdb4db42caa6b23))
+
+### 👷 CI/CD
+
+* fix ci ([bff80ac](https://github.com/pynickle/Neo-Language-Reload/commit/bff80acd1ba42019cc0afacf7991406dbaab485c))
+
 ## [5.0.2](https://github.com/pynickle/Neo-Language-Reload/compare/v5.0.1...v5.0.2) (2026-12-04)
 
 ### 🐛 Bug Fixes
